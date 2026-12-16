@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "asOf": "2026-12-15T11:00:26-05:00",
+ "date": "2026-12-16",
+ "asOf": "2026-12-16T01:39:10-05:00",
  "mode": "PAPER",
  "armed": true,
  "risk": 100.0,
@@ -11,22 +11,5 @@
  "dayPnl": 0.0,
  "dayR": 0.0,
  "trades": [],
- "log": [
-  "09:48 Watching 29 names: NET ORCL TSLA NBIS VIAV ALAB DELL BKNG RBRK OKTA MU UAL GMAB CRDO LITE SAIL CMCSA SNOW JMKE CBRS PLTR S NTSK COHR BEKE META AMRZ CIEN CRWV (9:15 list: META NET ORCL TSLA CRWV NBIS MU)",
-  "09:48 9:45 error: 'float' object cannot be interpreted as an integer",
-  "09:50 9:50 error: 'float' object cannot be interpreted as an integer",
-  "09:55 9:55 error: 'float' object cannot be interpreted as an integer",
-  "10:00 10:00 error: 'float' object cannot be interpreted as an integer",
-  "10:05 10:05 error: 'float' object cannot be interpreted as an integer",
-  "10:10 10:10 error: 'float' object cannot be interpreted as an integer",
-  "10:15 10:15 error: 'float' object cannot be interpreted as an integer",
-  "10:20 10:20 error: 'float' object cannot be interpreted as an integer",
-  "10:25 10:25 error: 'float' object cannot be interpreted as an integer",
-  "10:30 10:30 error: 'float' object cannot be interpreted as an integer",
-  "10:35 10:35 error: 'float' object cannot be interpreted as an integer",
-  "10:40 10:40 error: 'float' object cannot be interpreted as an integer",
-  "10:45 10:45 error: 'float' object cannot be interpreted as an integer",
-  "10:50 10:50 error: 'float' object cannot be interpreted as an integer",
-  "10:55 10:55 error: 'float' object cannot be interpreted as an integer"
- ]
+ "log": []
 }
