@@ -957,9 +957,9 @@ date,time,ticker,type,grade,spy_vs_vwap,entry,stop,target,qty,result,r,usd
 2026-12-16,09:40,LRCX,first,A,above,184.30,177.40,194.64,14,open,0.07,6.67
 2026-12-16,09:40,ON,first,A,above,64.32,62.39,67.22,51,open,0.19,18.62
 2026-12-16,09:40,DELL,first,A,above,314.99,300.39,336.88,6,open,0.53,52.85
-2026-12-16,09:40,SMCI,first,A,above,22.45,21.49,23.89,104,open,0.60,60.09
 2026-12-16,09:40,VRT,first,A,above,179.47,172.66,189.68,14,open,0.24,24.46
 2026-12-16,09:40,GEV,first,A,above,751.87,729.60,785.27,4,open,0.68,68.28
+2026-12-16,09:40,SMCI,first,A,above,22.45,21.49,23.89,104,open,0.60,60.09
 2026-12-16,09:55,ENTG,first,A,below,142.62,136.95,151.12,17,target,1.50,150.00
 2026-12-16,10:00,SNDK,ADD,A,below,89.17,83.93,97.03,19,open,0.53,53.47
 2026-12-16,10:00,LRCX,repeat,A,below,183.57,176.67,193.91,14,open,0.17,17.26
@@ -976,7 +976,6 @@ date,time,ticker,type,grade,spy_vs_vwap,entry,stop,target,qty,result,r,usd
 2026-12-16,10:10,VRT,repeat,A,above,178.97,172.17,189.19,14,open,0.32,31.73
 2026-12-16,10:15,APP,first,A+,above,452.65,440.15,471.39,8,stop,-1.00,-100.00
 2026-12-16,10:20,STM,repeat,A,above,43.23,42.10,44.93,88,open,0.51,51.27
-2026-12-16,10:20,TSM,first,A,above,330.27,321.80,342.97,11,open,0.35,35.31
 2026-12-16,10:20,SMCI,repeat,A,above,22.43,21.47,23.86,104,open,0.63,62.70
 2026-12-16,10:25,TTMI,repeat,A,above,63.00,59.90,67.65,32,open,1.03,102.68
 2026-12-16,10:25,AMKR,first,A,above,30.73,29.57,32.47,86,open,0.22,22.45
