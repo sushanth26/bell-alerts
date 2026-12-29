@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-29",
+ "asOf": "2026-12-29T15:51:31-05:00",
+ "mode": "PAPER",
+ "armed": true,
+ "risk": 100.0,
+ "maxTrades": 6,
+ "maxLossR": 3.0,
+ "halted": null,
+ "equity": 100000.0,
+ "dayPnl": 0.0,
+ "dayR": 0.0,
+ "trades": [],
+ "log": [
+  "15:51 Nothing to close at the end of the day."
+ ]
+}
